@@ -54,5 +54,3 @@ angular-testing/
 └── README.md
 ```
 
-## Screenshots
-The screenshots folder contains visual reference captures for the employee directory and the expected Karma test-results layout at the tutorial checkpoints. These are presentation previews, not output captured from a completed local Angular/Karma run. Replace them with screenshots from your own `ng serve` and `ng test` sessions before submitting them as execution evidence.
