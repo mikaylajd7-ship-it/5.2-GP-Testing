@@ -1,0 +1,23 @@
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">A</span><span>Angular<span class="brand-light">Testing</span></span></div>
+  <div class="topbar-right"><span class="status-dot"></span> Mikayla Dickerson · Directory demo</div>
+</header>
+<main class="page-shell">
+  <section class="intro">
+    <p class="eyebrow">TEAM DIRECTORY</p>
+    <h1>Meet the team</h1>
+    <p class="subtitle">A simple employee directory powered by an Angular service.</p>
+  </section>
+  <section class="directory" aria-label="Employee directory">
+    <article class="person-card" *ngFor="let user of users">
+      <div class="avatar" [attr.aria-label]="user.name + ' avatar'">{{ user.name.charAt(0) }}</div>
+      <div class="person-info">
+        <h2>{{ user.name }}</h2>
+        <p class="role">{{ user.role }}</p>
+        <div class="pokemon"><span class="pokemon-label">Favorite character</span><span class="pokemon-value">{{ user.pokemon }}</span></div>
+      </div>
+      <span class="card-arrow" aria-hidden="true">↗</span>
+    </article>
+  </section>
+  <footer class="page-footer"><span>Mikayla Dickerson · {{ users.length }} team members</span><span>Angular · Jasmine · Karma</span></footer>
+</main>

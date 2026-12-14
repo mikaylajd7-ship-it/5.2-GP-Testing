@@ -1,0 +1,25 @@
+ .topbar { height: 68px; display:flex; align-items:center; justify-content:space-between; padding:0 7.5%; background:#fff; border-bottom:1px solid #e8edf5; }
+.brand { display:flex; align-items:center; gap:11px; font-size:17px; font-weight:700; color:#26334b; letter-spacing:-.3px; }
+.brand-mark { display:grid; place-items:center; width:31px; height:31px; border-radius:9px; color:#fff; background:#7657e8; font-weight:700; }
+.brand-light { color:#7657e8; margin-left:4px; }
+.topbar-right { display:flex; align-items:center; gap:8px; color:#718098; font-size:12px; }
+.status-dot { width:7px; height:7px; border-radius:50%; background:#36b987; }
+.page-shell { max-width:1080px; margin:0 auto; padding:65px 34px 35px; }
+.eyebrow { color:#7657e8; font-size:11px; font-weight:700; letter-spacing:1.7px; margin:0 0 13px; }
+h1 { font-size:36px; letter-spacing:-1.4px; color:#202b40; margin:0; }
+.subtitle { color:#7a879b; font-size:14px; margin:11px 0 0; }
+.directory { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:17px; margin-top:38px; }
+.person-card { min-height:190px; position:relative; background:#fff; border:1px solid #e8edf5; border-radius:13px; padding:23px 20px; box-shadow:0 4px 14px rgba(32,48,77,.035); }
+.avatar { width:43px; height:43px; display:grid; place-items:center; border-radius:12px; color:#6546d5; background:#f0edff; font-size:17px; font-weight:700; margin-bottom:17px; }
+.person-card:nth-child(2) .avatar { color:#167d91; background:#e8f7fa; }
+.person-card:nth-child(3) .avatar { color:#b36a24; background:#fff3e5; }
+.person-card:nth-child(4) .avatar { color:#28865d; background:#e9f8ef; }
+.person-info h2 { font-size:16px; margin:0 0 4px; color:#29364d; }
+.role { font-size:12px; color:#8390a3; margin:0 0 17px; }
+.pokemon { display:flex; flex-direction:column; gap:4px; border-top:1px solid #eef1f6; padding-top:12px; }
+.pokemon-label { color:#9aa5b5; font-size:10px; text-transform:uppercase; letter-spacing:.6px; }
+.pokemon-value { color:#53627a; font-size:12px; font-weight:600; }
+.card-arrow { position:absolute; right:17px; top:17px; color:#b1bac8; font-size:15px; }
+.page-footer { display:flex; justify-content:space-between; margin-top:35px; border-top:1px solid #e7ebf2; padding-top:17px; color:#9aa5b5; font-size:11px; }
+@media(max-width:800px){.directory{grid-template-columns:repeat(2,minmax(0,1fr));}.page-shell{padding:45px 22px;}}
+@media(max-width:480px){.directory{grid-template-columns:1fr;}.topbar{padding:0 20px;}.page-footer{gap:10px;flex-wrap:wrap;}}

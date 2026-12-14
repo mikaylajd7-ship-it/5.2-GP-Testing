@@ -1,0 +1,16 @@
+Angular Testing Project | Source Verification
+Command: node verification/source-verification.js
+
+PASS  UsersService defines the User type and Observable methods
+PASS  UsersService contains Jane, Bob, Jim, and Adam
+PASS  all() returns the employee collection as an observable
+PASS  findOne() searches by the supplied ID
+PASS  Jasmine service tests cover creation, all(), and findOne()
+PASS  Application and Home components each have a creation test
+PASS  HomeComponent loads users from UsersService
+PASS  Home template renders each employee with ngFor
+PASS  Default route points to HomeComponent
+PASS  Total Jasmine specs in project equals five
+
+Result: 10/10 source checks passed
+Scope: static source verification only; this is not a Karma/browser test run.
